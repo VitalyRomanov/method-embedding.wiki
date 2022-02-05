@@ -1,4 +1,3 @@
-# Source Code Tools
 Library for analyzing source code with graphs and NLP. What this repository can do:
 
 1. Fetch source codes for packages in pip
